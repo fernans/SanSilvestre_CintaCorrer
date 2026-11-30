@@ -1,0 +1,18 @@
+Operativa:
+-Pantalla de inicio para meter tu mail
+-Una vez metido la maquina se pone en marcha a una velocidad fija
+-Al recorrer los 123 metros se para
+-En pantalla se muestra la imagen de la cámara, rodeada con un marco/adorno corporativo.
+-Se muestra un botón de "tomar foto".
+-Al pulsarse: Aparece una cuenta atrás de 3 segundos.
+-La pantalla parpadea en blanco (a modo de flash) y la foto queda capturada.
+-Se muestra la imagen fija con 2 botones. Enviar o Repetir.
+(también se mostrará una leyenda legal advirtiendo de que la foto será compartida en internet)
+-Si pulsa Repetir, se vuelve a la imagen de cámara y la cuenta atrás.
+-Si pulsa Enviar, la foto se enviará por mail al usuario y a un servidor publicando después en twitter el enlace.
+(se mostrará un simbolo de espera, por si la operación tarda)
+-Se mostrará un letrero final de Agradecimientos. (durante unos 5 segundos)
+-Se vuelve al inicio de la operativa.
+ 
+
+Fecha evento: 8-9 diciembre 2015

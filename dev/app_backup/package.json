@@ -1,0 +1,27 @@
+{
+  "name": "nw-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "single-instance": true,
+  "author": "",
+  "window": {
+    "toolbar": false,
+    "width": 1600,
+    "height": 900,
+    "position": "center",
+    "fullscreen": false,
+    "frame": false,
+    "__kiosk": true
+  },
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^1.10.0",
+    "pretty-bytes": "^1.0.2",
+    "serialport": "^2.0.5",
+    "twitter": "^1.2.5"
+  }
+}

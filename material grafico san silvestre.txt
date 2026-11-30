@@ -1,0 +1,74 @@
+Buenas...
+
+A continuación describo el material gráfico necesario,
+y la forma en la que debería ser entregado.
+
+
+
+En general, para cada apartado,
+se tendrá una captura/maquetación general de donde irá cada elemento
+(botones, logos, alertas, etc)
+para tomarlo como referencia. [en formato JPG]
+
+Después se necesitarán las diferentes piezas/elementos por separado,
+siempre atendiendo a ser únicamente el elemento (recortado) y sin fondo,
+con el tamaño adecuado. [en formato PNG, que da soporte a canal alfa]
+
+En cuanto a los textos, será necesario obtener la fuente [archivo formato .ttf],
+e indicar el tamaño y color a aplicarle.
+En cuanto a colores, la forma adecuada de dar una referncia sería por medio
+del formato web: ej: #FF0000 (se obtiene facilmente en multiples aplicaciones de diseño)
+
+Los videos serán en formato .MP4 (codificados con codec H.264)
+
+
+
+La aplicación queda dividia en los siguientes apartados:
+
+- introducción mail
+ref: (indicar donde y en que tamaño irá el texto de introducción del mail)
+fondo.
+tecla (opcional): se utilizarán varias de estas "teclas" para formar el teclado. (no incluir la letra)
+boton aceptar/continuar.
+
+- aviso inicio de la cinta
+ref: (indicar tamaño de la cuenta atrás, 3, 2, 1...)
+fondo.
+
+- video/recorrido en la cinta
+ref: (tamaño del vídeo)
+fondo (si lo hay)
+video (recordar mantener la proporción adecuada, segun la ref)
+  [el video deberá durar lo necesario para el recorrido en metros sobre la cinta]
+barra progreso (opcional): tamaño posición y color con que se irá llenando.
+alerta desconexión: aviso cuando se desconecta el sensor de seguridad de la cinta.
+
+- camara para captura de foto
+ref: (tamaño y posición de la camara) (indicar tamaño de la cuenta atrás, 3, 2, 1...)
+fondo
+decoración de la foto: (recordar respetar el tamaño y proporcion de la camara)
+tomar foto: boton
+
+
+- confirmación de aceptar la foto (enviar o repetir)
+ref:
+fondo (recordar posibles leyendas de "aceptacion de terminos")
+repetir: boton
+enviar:  boton
+
+- mensaje de espera (mientras se hace el envio)
+ref:
+fondo
+animación espera: (es valido un archivo .gif)
+
+- mensaje de agradecimientos (final)
+ref:
+fondo
+
+
+
+Otros materiales e información necesarias:
+- Mensaje a enviar por Mail (composición html en que se incluya la foto capturada)
+- Cuentas y Servidor de mail a utilizar (dirección del remite, servidor, usuario y contraseña)
+- Mensaje a agregar en Twitter (opcional: puede subirse SOLO la foto)
+- Cuenta de Aplicación Twitter (consumer_key, consumer_secret, access_token_key, access_token_secret)

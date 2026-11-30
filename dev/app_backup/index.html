@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+	<meta charset="utf-8">
+	<title>San Silvestre - ::Cubensis::</title>
+
+	<link rel="stylesheet" href="./css/styles.css">
+
+</head>
+<body>
+    <!-- BOTON RESET -->
+    <div class="bloque centrado" id="reset" style="z-index: 1; bottom:90%; height:10%; left:90%; width: 10%; background-color: red;"></div>
+    
+     <!-- MOSCA -->
+    <img class="bloque" id="reset" style="z-index: 1; bottom:0; right:0;" src="media/mosca.png"/>
+    
+    <!-- BIENVENIDO -->
+    <div class="pagina" id="bienvenido">
+        <div class="bloque centrado" style="width:50%; height: 50%;">
+            <h1>
+            Bienvenido.
+            </h1>
+        </div>
+        <div class="bloque centrado" style="top:90%; width: 50%;">
+            <div class="button" id="continuar">Continuar</div>
+        </div>
+    </div>
+    
+    <!-- MAIL -->
+    <div class="pagina" id="mail">
+        <form id="form">
+            <div class="bloque centrado" style="width: 100%; height: 70%;">
+                    <h1>Introduzca su e-mail:</h1>
+                    <input id="mail" type="email" required style="font-size: 75px;" maxlength="20">
+                    <br><br>
+                    <div style="margin-top: 20px;">
+                        <div>
+                        <div class="tecla">1</div>
+                        <div class="tecla">2</div>
+                        <div class="tecla">3</div>
+                        <div class="tecla">4</div>
+                        <div class="tecla">5</div>
+                        <div class="tecla">6</div>
+                        <div class="tecla">7</div>
+                        <div class="tecla">8</div>
+                        <div class="tecla">9</div>
+                        <div class="tecla">0</div>
+                        <div class="tecla" id="borrar"><--</div>
+                        </div><div>
+                        <div class="tecla">q</div>
+                        <div class="tecla">w</div>
+                        <div class="tecla">e</div>
+                        <div class="tecla">r</div>
+                        <div class="tecla">t</div>
+                        <div class="tecla">y</div>
+                        <div class="tecla">u</div>
+                        <div class="tecla">i</div>
+                        <div class="tecla">o</div>
+                        <div class="tecla">p</div>
+                        </div><div>
+                        <div class="tecla">-</div>
+                        <div class="tecla">a</div>
+                        <div class="tecla">s</div>
+                        <div class="tecla">d</div>
+                        <div class="tecla">f</div>
+                        <div class="tecla">g</div>
+                        <div class="tecla">h</div>
+                        <div class="tecla">j</div>
+                        <div class="tecla">k</div>
+                        <div class="tecla">l</div>
+                        </div><div>
+                        <div class="tecla">_</div>
+                        <div class="tecla">z</div>
+                        <div class="tecla">x</div>
+                        <div class="tecla">c</div>
+                        <div class="tecla">v</div>
+                        <div class="tecla">b</div>
+                        <div class="tecla">n</div>
+                        <div class="tecla">m</div>
+                        <div class="tecla">.</div>
+                        <div class="tecla">@</div>
+                        </div>
+                    </div>
+            </div>
+            <div class="bloque" style="right: 10%; bottom: 10%">
+                <div class="button" id="continuar">Continuar...</div>
+            </div>
+        </form>
+    </div>
+
+    <!-- FOTONY -->
+    <div class="pagina" id="fotony">
+        <div class="bloque centrado" style="width:50%; height: 50%;">
+            <h1>
+            Foto NY.
+            </h1>
+        </div>
+    </div>
+        
+    <!-- PREVIDEO -->
+    <div class="pagina" id="prevideo">
+        <div id="n1" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">1</h1>
+        </div>
+        <div id="n2" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">2</h1>
+        </div>
+        <div id="n3" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">3</h1>
+        </div>
+    </div>
+        
+    <!-- VIDEO -->
+    <div class="pagina" id="video">
+        <div class="bloque centrado" style="width: 80%; height: 100%;">
+            <h1>Video paseo</h1>
+            <video src="media/video1.mp4" autoplay height="80%"></video>
+            <progress id="barra" max="100" value="0" style="width:80%; height:20px"></progress>
+        </div>
+        <div class="bloque centrado" id="alerta" style="width:50%; height: 40%;">
+            <h1>
+            Se ha desconectado el dispositivo de seguridad.<br/>
+            Vuelva a conectarlo para continuar.
+            </h1>
+        </div>
+    </div>
+    
+    <!-- ENHORABUENA -->
+    <div class="pagina" id="enhorabuena">
+        <div class="bloque centrado" style="width:50%; height: 50%;">
+            <h1>
+            Enhorabuena.
+            </h1>
+        </div>
+        <div class="bloque centrado" style="top:90%; width: 50%;">
+            <div class="button" id="continuar">Continuar</div>
+        </div>
+    </div>    
+        
+    <!-- TAKE -->
+    <div class="pagina" id="take">
+        <div class="bloque centrado" style="width: 100%; height:100%;">
+            <h1>Hazte una foto</h1>
+            <video id="camara"></video>
+        </div>
+        <img id="adorno" src="media/decoracion.png" style="position: absolute;"/>
+        <div class="bloque centrado" style="top:90%; width: 50%;">
+            <div class="button" id="tomar">Tomar Foto</div>
+        </div>
+        <div id="n1" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">1</h1>
+        </div>
+        <div id="n2" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">2</h1>
+        </div>
+        <div id="n3" class="bloque centrado" style="width: 50%; height: 50%;">
+            <h1 class="cuenta">3</h1>
+        </div>
+        <div id="flash" class="bloque centrado" style="width: 100%; height: 100%; background: white;">
+        </div>
+    </div>
+    
+    <!-- SHOW -->
+    <div class="pagina" id="show">
+        <div class="bloque centrado" style="width: 100%; height: 100%;">
+            <h1>Utilizar esta foto</h1>
+            <img id="foto"></img>
+        </div>
+        <div class="bloque centrado" style="top: 90%; width: 50%;">
+            <div class="button" id="repetir">Repetir</div>
+            <div class="button" id="aceptar">Aceptar</div>
+        </div>
+    </div>
+    
+    <!-- ENVIAR -->
+    <div class="pagina" id="enviar">
+        <div class="bloque centrado" style="width: 80%; height: 80%;">
+            <div class="bloque centrado" style="background: black; border: 5px solid gray; width: 50%; height: 20%; bottom: 50%; padding: 2%;">
+                <code>Enviando por mail a: <span id="destino"/>...</code><br/>
+                <code id="twitter" class="oculto">Publicando en Twitter...<span id="twitter"/></code><br/>
+            </div>
+            <div class="bloque centrado" style="height: 10%;">
+                <img src="media/wait.gif" />
+            </div>
+        </div>
+    </div>
+    
+    <!-- GRACIAS -->
+    <div class="pagina" id="gracias">
+        <div class="bloque centrado" style="width:50%; height: 40%;">
+            <h1>
+            Gracias por participar.
+            </h1>
+        </div>
+    </div>
+    
+</body>
+    <script src="./js/jquery.min.js"></script>
+	<script src="./js/script.js"></script>
+</html>
